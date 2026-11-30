@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Yusra Osan, Information Technology student.">
+  <title>Yusra Osan | Student Portfolio</title>
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg container py-3" aria-label="Main navigation">
+      <a class="navbar-brand fw-bold" href="#home">Yusra<span>.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2"><button id="themeToggle" class="btn theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">🌙 Dark mode</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section py-5">
+      <div class="container py-lg-4">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 order-2 order-lg-1">
+            <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+            <h1 class="display-4 fw-bold">Hello, I'm <span>Yusra Osan</span></h1>
+            <h2 class="h4 fw-normal mt-3">Information Technology Student</h2>
+            <p class="hero-description mt-3">Aspiring Web Developer interested in programming, networking, and database management. I enjoy learning new things and improving my technical skills.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#projects" class="btn btn-main">Explore My Projects</a>
+              <a href="#contact" class="btn btn-outline-main">Contact Me</a>
+            </div>
+            <p class="location mt-4 mb-0">📍 Yemen</p>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2 text-center">
+            <img class="profile-image img-fluid" src="images/profile.jpg" alt="Illustration of Yusra sitting at a desk with a laptop">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section-padding">
+      <div class="container narrow-container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-intro">I am a motivated Information Technology student with a strong academic background and a passion for technology, programming, and creative problem-solving. I am interested in web development, computer networking, and database management. I always try to develop my skills through university projects and independent learning.</p>
+      </div>
+    </section>
+
+    <section id="education" class="section-padding alternate-section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="education-box row g-4">
+          <div class="col-md-6">
+            <h3 class="h5">Bachelor's Degree in Information Technology</h3>
+            <p class="mb-1">University of the Arabs</p>
+            <p class="mb-0">Currently studying in <strong>Level 3</strong>.</p>
+          </div>
+          <div class="col-md-6">
+            <h3 class="h5">Academic Achievements</h3>
+            <ul class="mb-0">
+              <li>First Place – Level 1 (Excellent)</li>
+              <li>Third Place – Level 2 (Very Good)</li>
+              <li>High School Graduation: 97%</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">My Skills</h2>
+        <h3 class="sub-title">Technical Skills</h3>
+        <div class="skill-list">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>DBMS</span>
+          <span>Computer Networking</span><span>Cisco Packet Tracer</span><span>Microsoft Office</span>
+        </div>
+        <div class="mt-4">
+          <h3 class="sub-title">Soft Skills</h3>
+          <ul class="soft-skills">
+            <li>Problem Solving</li><li>Time Management</li><li>Self-Learning</li>
+            <li>Teamwork</li><li>Communication</li><li>Creativity and Adaptability</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section-padding alternate-section">
+      <div class="container">
+        <h2 class="section-title">Academic Projects & Learning</h2>
+        <p class="section-intro">Explore some of the topics and projects I have been working on during my studies. Choose a specialization to filter the projects.</p>
+        <div class="filter-bar d-flex flex-wrap gap-2 mt-4" role="group" aria-label="Filter projects by specialization">
+          <button class="btn filter-btn active" data-filter="all" type="button" aria-pressed="true">All Projects</button>
+          <button class="btn filter-btn" data-filter="networking" type="button" aria-pressed="false">Networking</button>
+          <button class="btn filter-btn" data-filter="web" type="button" aria-pressed="false">Web Development</button>
+          <button class="btn filter-btn" data-filter="database" type="button" aria-pressed="false">Database</button>
+          <button class="btn filter-btn" data-filter="programming" type="button" aria-pressed="false">Programming</button>
+        </div>
+        <div class="row g-4 mt-1" id="projectGrid">
+          <div class="col-md-6 col-lg-3 project-item" data-category="networking">
+            <article class="project-card h-100">
+              <span class="project-category">Networking</span><h3 class="h5 mt-3">Campus Network Design</h3>
+              <p>Smart University Campus Network Design using Cisco Packet Tracer.</p>
+              <button class="btn btn-sm btn-outline-main mt-auto project-details" type="button" data-title="Campus Network Design" data-category="Networking" data-description="Smart University Campus Network Design using Cisco Packet Tracer.">View Details</button>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3 project-item" data-category="web">
+            <article class="project-card h-100">
+              <span class="project-category">Web Development</span><h3 class="h5 mt-3">Web Development</h3>
+              <p>Learning and building web pages using HTML, CSS, and JavaScript.</p>
+              <button class="btn btn-sm btn-outline-main mt-auto project-details" type="button" data-title="Web Development" data-category="Web Development" data-description="Learning and building web pages using HTML, CSS, and JavaScript.">View Details</button>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3 project-item" data-category="database">
+            <article class="project-card h-100">
+              <span class="project-category">Database</span><h3 class="h5 mt-3">Database Management</h3>
+              <p>Practicing database design and management concepts.</p>
+              <button class="btn btn-sm btn-outline-main mt-auto project-details" type="button" data-title="Database Management" data-category="Database" data-description="Practicing database design and management concepts.">View Details</button>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3 project-item" data-category="programming">
+            <article class="project-card h-100">
+              <span class="project-category">Programming</span><h3 class="h5 mt-3">C# Programming</h3>
+              <p>Studying programming and object-oriented concepts using C#.</p>
+              <button class="btn btn-sm btn-outline-main mt-auto project-details" type="button" data-title="C# Programming" data-category="Programming" data-description="Studying programming and object-oriented concepts using C#.">View Details</button>
+            </article>
+          </div>
+        </div>
+        <p id="noProjects" class="text-center mt-4 d-none">No projects found in this category.</p>
+      </div>
+    </section>
+
+    <section class="section-padding">
+      <div class="container narrow-container">
+        <h2 class="section-title">Career Objective</h2>
+        <p class="section-intro">My goal is to strengthen my knowledge in Information Technology, improve my programming and web development skills, and gain practical experience through academic and professional opportunities while contributing to innovative technology solutions.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section section-padding">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <h2 class="section-title">Contact Me</h2>
+            <p>Feel free to contact me using the details below or send a message through the form.</p>
+            <div class="contact-details">
+              <p><strong>Email:</strong> <a href="mailto:yusraosanba@gmail.com">yusraosanba@gmail.com</a></p>
+              <p><strong>Phone:</strong> <a href="tel:781529608">781529608</a></p>
+              <p><strong>Location:</strong> Yemen</p>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="mb-3">
+                <label for="contactName" class="form-label">Your Name</label>
+                <input class="form-control" id="contactName" name="name" type="text" placeholder="Enter your name" required minlength="2">
+                <div class="invalid-feedback">Please enter at least 2 characters for your name.</div>
+              </div>
+              <div class="mb-3">
+                <label for="contactEmail" class="form-label">Email Address</label>
+                <input class="form-control" id="contactEmail" name="email" type="email" placeholder="name@example.com" required>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <div class="mb-3">
+                <label for="contactMessage" class="form-label">Message</label>
+                <textarea class="form-control" id="contactMessage" name="message" rows="4" placeholder="Write your message" required minlength="10"></textarea>
+                <div class="invalid-feedback">Your message must contain at least 10 characters.</div>
+              </div>
+              <button class="btn btn-main" type="submit">Validate Message</button>
+              <p id="formSuccess" class="form-success mt-3 mb-0" role="status" aria-live="polite"></p>
+              <p class="form-note mt-2 mb-0">This demo validates the form in your browser; it does not send messages to a server.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer py-3 text-center">
+    <p class="mb-0">© <span id="year"></span> Yusra Osan. All rights reserved.</p>
+  </footer>
+
+  <!-- Project details modal -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header"><h2 class="modal-title fs-5" id="projectModalTitle">Project Details</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+        <div class="modal-body"><p class="small text-uppercase project-category" id="modalCategory"></p><p id="modalDescription" class="mb-0"></p></div>
+        <div class="modal-footer"><button type="button" class="btn btn-main" data-bs-dismiss="modal">Close</button></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
